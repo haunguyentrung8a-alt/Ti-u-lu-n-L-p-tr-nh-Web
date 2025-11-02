@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trường Đại học Văn Hiến</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="images/Logo_Trường_Đại_Học_Văn_Hiến.png" alt="Logo Văn Hiến">
+      <h1>Đại học Văn Hiến</h1>
+    </div> 
+    <ul>
+      <li><a href="#gioithieu">Giới thiệu</a></li>
+      <li><a href="#nganhhoc">Ngành học</a></li>
+      <li><a href="#dangky">Đăng ký</a></li>
+    </ul>
+    <button id="darkModeToggle">🌓</button>
+  </nav>
+
+  <section id="gioithieu">
+    <h2>Giới thiệu về trường</h2>
+    <p>Đại học Văn Hiến là một trường đại học tư thục đa ngành tại Thành phố Hồ Chí Minh, được thành lập vào năm 1997. Trường đào tạo đa dạng các cấp độ từ cao đẳng đến sau đại học thuộc nhiều lĩnh vực như kinh tế, du lịch, kỹ thuật, xã hội và truyền thông, với sứ mệnh "Thành nhân trước thành danh". Đại học Văn Hiến chú trọng vào chương trình đào tạo ứng dụng, phát triển kỹ năng mềm và tạo điều kiện cho sinh viên có trải nghiệm thực tế ngay từ khi còn ngồi trên ghế nhà trường. .</p>
+    <p>
+    Với phương châm <strong>“Học để làm người, học để lập nghiệp, học để cống hiến”</strong>, nhà trường không ngừng cải tiến
+    chương trình giảng dạy, phương pháp đào tạo và đầu tư cơ sở vật chất hiện đại nhằm mang đến môi trường học tập sáng tạo, năng động và thân thiện.
+  </p>
+
+  <p>
+    Hiện nay, Trường Đại học Văn Hiến đào tạo hơn 20 ngành học thuộc nhiều lĩnh vực như Kinh tế – Quản trị, Công nghệ, Ngôn ngữ, Du lịch, Nghệ thuật và Xã hội.
+    Chương trình học được thiết kế theo hướng ứng dụng, kết hợp chặt chẽ giữa lý thuyết và thực hành, giúp sinh viên có thể tiếp cận với thực tế nghề nghiệp ngay từ khi còn ngồi trên ghế giảng đường.
+  </p>
+
+  <p>
+    Bên cạnh đó, nhà trường luôn chú trọng hợp tác quốc tế và liên kết doanh nghiệp để mở rộng cơ hội thực tập, học tập và việc làm cho sinh viên.
+    Nhiều chương trình trao đổi sinh viên, học bổng và hoạt động ngoại khóa được tổ chức thường xuyên, giúp sinh viên phát triển kỹ năng mềm, tư duy sáng tạo và khả năng hội nhập toàn cầu.
+  </p>
+
+  <img src="images/Sinh viên Văn Hiến.jpg" alt="Sinh viên Văn Hiến" class="intro-img">
+  </section>
+
+  <section id="nganhhoc">
+    <h2>Các ngành đào tạo</h2>
+    <ul>
+      <li>Quản trị kinh doanh</li>
+      <li>Công nghệ thông tin</li>
+      <li>Ngôn ngữ Anh</li>
+      <li>Tài chính – Ngân hàng</li>
+      <li>Kinh doanh thương mai</li>
+      <li>Logitics và Quản lý chuỗi cung ứng</li>
+      <li>Công nghệ sinh học</li>
+    </ul>
+  </section>
+
+  <section id="countdownSection">
+    <h2>Thời hạn nộp hồ sơ tuyển sinh</h2>
+    <p id="countdown"></p>
+  </section>
+
+  <section id="dangky">
+    <h2>Đăng ký tuyển sinh</h2>
+    <form id="applyForm">
+      <label>Họ và tên:</label>
+      <input type="text" name="name" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Ngành học mong muốn:</label>
+      <select name="major" required>
+        <option value="">-- Chọn ngành --</option>
+        <option>Quản trị kinh doanh</option>
+        <option>Công nghệ thông tin</option>
+        <option>Ngôn ngữ Anh</option>
+        <option>Tài chính – Ngân hàng</option>
+        <option>Kinh doanh thương mại</option>
+        <option>Logitics và Quản lý chuỗi cung ứng</option>
+        <option>Công nghệ sinh học</option>
+      </select>
+
+      <button type="submit">Gửi đăng ký</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Trường Đại học Văn Hiến. Mọi quyền được bảo lưu.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
